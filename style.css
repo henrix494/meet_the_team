@@ -1,0 +1,340 @@
+/* http://meyerweb.com/eric/tools/css/reset/ 
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  font: inherit;
+  vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section {
+  display: block;
+}
+body {
+  line-height: 1;
+}
+ol,
+ul {
+  list-style: none;
+}
+blockquote,
+q {
+  quotes: none;
+}
+blockquote:before,
+blockquote:after,
+q:before,
+q:after {
+  content: "";
+  content: none;
+}
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+main {
+}
+section {
+  border-radius: 30px;
+  display: grid;
+  grid-template-rows: repeat(2, 1fr);
+  grid-template-columns: repeat(4, 1fr);
+  background-color: #f3f4f6;
+}
+
+.meet_the_brain {
+  grid-column: span 2;
+  height: 100%;
+
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 40px;
+}
+@media screen and (min-width: 600px) {
+  main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100dvh;
+    width: 100dvw;
+  }
+}
+@media screen and (max-width: 1280px) and (min-width: 600px) {
+  section {
+    grid-template-rows: repeat(2, 1fr);
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .meet_the_brain {
+    grid-column: span 3;
+  }
+  .or {
+    order: 1;
+  }
+  .last {
+    order: 2;
+  }
+  .preLast {
+    order: 3;
+  }
+  .main {
+    height: 100vh;
+  }
+}
+@media screen and (max-width: 600px) {
+  section {
+    display: flex;
+    flex-direction: column;
+  }
+  .first {
+    order: 0;
+  }
+  .or {
+    order: 6;
+    height: 400px;
+  }
+  .main {
+    height: max-content;
+  }
+  .text-section {
+    width: 300px !important;
+  }
+}
+img {
+  width: 100%;
+}
+.text-section {
+  width: 400px;
+}
+span {
+  color: #334aad;
+}
+h1 {
+  font-size: 2.2rem;
+  font-weight: 500;
+}
+.person_one {
+  background-color: #c1b6f8;
+  background-image: url("./resources/person_1.png");
+  background-position: bottom;
+  background-size: contain;
+  background-repeat: no-repeat;
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+.person_one::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    180deg,
+    rgba(217, 217, 217, 0) 0%,
+    rgba(0, 0, 0, 0.281) 100%
+  );
+}
+
+.person_two {
+  background-color: #edacd2;
+  background-image: url("./resources/person_2.png");
+  background-position: bottom;
+  background-size: contain;
+  background-repeat: no-repeat;
+  position: relative;
+}
+.person_two::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    180deg,
+    rgba(217, 217, 217, 0) 0%,
+    rgba(0, 0, 0, 0.281) 100%
+  );
+}
+.person_three {
+  background-color: #9cc4f8;
+  background-image: url("./resources/person_3.png");
+  background-position: bottom;
+  background-size: contain;
+  background-repeat: no-repeat;
+  position: relative;
+}
+.person_three::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    180deg,
+    rgba(217, 217, 217, 0) 0%,
+    rgba(0, 0, 0, 0.281) 100%
+  );
+}
+.person_four {
+  background-color: #f8d8b1;
+  background-image: url("./resources/person_4.png");
+  background-position: bottom;
+  background-size: contain;
+  background-repeat: no-repeat;
+  position: relative;
+}
+.person_four::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    180deg,
+    rgba(217, 217, 217, 0) 0%,
+    rgba(0, 0, 0, 0.281) 100%
+  );
+}
+.person_five {
+  background-color: #86e7d4;
+  background-image: url("./resources/person_5.png");
+  background-position: bottom;
+  background-size: contain;
+  background-repeat: no-repeat;
+  position: relative;
+}
+.person_five::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    180deg,
+    rgba(217, 217, 217, 0) 0%,
+    rgba(0, 0, 0, 0.281) 100%
+  );
+}
+.card {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-rows: 1fr auto; /* First row takes available space, second row fits content */
+  /* Define a height for the card or ensure it's determined by content */
+  min-height: 200px; /* Example height */
+}
+.grid-item-bottom {
+  align-self: end; /* Aligns this item to the end of its grid area */
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.name {
+  color: white;
+  z-index: 10;
+  font-weight: 600;
+  font-size: 1.25rem;
+}
+.title {
+  color: rgb(223, 221, 221);
+  z-index: 10;
+  font-size: 400;
+}
+
+.arrow {
+  display: flex;
+  flex-direction: row;
+  padding-left: 50px;
+}
